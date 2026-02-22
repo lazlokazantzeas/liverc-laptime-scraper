@@ -1,0 +1,8 @@
+{
+    "base_url": "https://totalrcarena.liverc.com/practice/",
+    "transponder": "8761869",
+    "poll_seconds": 300,
+    "output_dir": "output",
+    "sqlite_path": "liverc_sessions.sqlite",
+    "user_agent": "RCPracticeWatcher/0.1 (+personal use; polite polling)"
+}
